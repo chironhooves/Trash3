@@ -1,0 +1,20 @@
+# opencv-python
+# pillow
+# numpy
+# tensorflow
+# keras
+# torch
+# torchvision
+# git+https://github.com/openai/CLIP.git
+# transformers
+# sentence-transformers
+# faiss-cpu
+# streamlit
+# plotly
+# pandas
+opencv-python
+pillow
+numpy
+tensorflow  # or tensorflow-macos if on M1/M2
+keras       # or keras-macos
+ultralytics
